@@ -1,14 +1,14 @@
 {
-  "last_scheduled_run": "2026-12-10T18:11:08.661Z",
+  "last_scheduled_run": "2026-12-11T19:34:04.327Z",
   "last_manual_run": null,
   "seeded_at": "2026-08-16",
   "last_run": {
     "event": "schedule",
-    "at": "2026-12-10T18:11:08.661Z",
+    "at": "2026-12-11T19:34:04.327Z",
     "gate": "success",
     "web": "success",
-    "run_id": "48612943983",
-    "sha": "56043f3"
+    "run_id": "48859355752",
+    "sha": "174a861"
   },
   "note": "定时闸门真的跑过的痕迹。只有 schedule 那次会写 last_scheduled_run，而新鲜度只读它 - 一次手动盖戳不得救活一条已经死掉的 cron。seeded_at 是我建这个文件的日子，它只买到一段嬽限期：过了嬽限期而 last_scheduled_run 还是 null，快闸门就红。"
 }
